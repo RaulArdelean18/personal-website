@@ -13,7 +13,7 @@ const data = {
   hero: {
     eyebrow: "B.Sc. Computer Science · Babeș-Bolyai University",
     name: "Raul Ardelean",
-    summary: "CS student at UBB and algorithmic problem setter targeting Machine Learning and Software Engineering.",
+    summary: "CS student at UBB and algorithmic problem setter targeting Software Engineering and Machine Learning.",
     targets: ["Machine Learning", "Software Engineering"],
     ctas: [
       { label: "Say Hello",    href: "mailto:raulardelean10@gmail.com", primary: true },
@@ -68,13 +68,6 @@ const data = {
       desc: "Created an official problem used in the 9th grade contest set at the Romanian National Olympiad in Informatics. Built the complete contest package: C++ official solution, statements, editorial, test generator, validators, and subtask-based test design. Focused on algorithmic correctness, edge-case coverage, and performance-aware input generation.",
       stack: ["C++","Bash/WSL Automation", "Problem Design", "Test Generation", "Validators", "IOI-style subtasks"],
       links: [{ label: "GitHub", href: "https://github.com/RaulArdelean18/ONI" }]
-    },
-    {
-      year: "Feb 2026 - Apr 2026",
-      title: "Municipal Internal Support Portal",
-      desc: "Hackathon project built with a teammate: internal AI support portal featuring ticket management, embedded document search, and a conversational assistant. Demonstrates rapid product delivery and full-stack implementation skills.",
-      stack: ["React 19", "Supabase", "Flowise", "Google Gemini", "Zustand", "Tailwind CSS", "Streamlit", "Vitest"],
-      links: [{ label: "GitHub", href: "https://github.com/Grupare-fractionala/Hackaton" }]
     }
   ],
   skills: [
@@ -83,7 +76,6 @@ const data = {
     "SQL",
     "Algorithms",
     "Data Structures",
-    "Machine Learning",
     "Complexity Analysis",
     "Graph Theory",
   ],
