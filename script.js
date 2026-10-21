@@ -73,7 +73,9 @@ const data = {
   skills: [
     "C/C++",
     "Python",
+    "Java",
     "SQL",
+    "Redis",
     "Algorithms",
     "Data Structures",
     "Complexity Analysis",
