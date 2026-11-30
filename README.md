@@ -74,10 +74,10 @@ Common updates:
 
 - `meta` - page title and description
 - `nav` - navigation links
-- `hero` - intro, resume link, targets, and social links
-- `journey` - education, achievements, and milestones
-- `projects` - featured projects and GitHub links
-- `skills` - technical skills
+- `hero` - name, the `cat about.txt` lines, and the hero links (email, CV, GitHub, LinkedIn)
+- `journey` - schools and their results, each tagged `award`, `committee`, `tutor` or `national`
+- `projects` - project cards; `visual` picks the illustration (`map` for GhostFleet, `polen` for the animated terminal)
+- `stack` - technical skills, grouped
 - `contact` - email and social/contact links
 
 Update `Raul-Ardelean-CV.pdf` when replacing the resume file.
