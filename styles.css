@@ -351,6 +351,10 @@ button { font: inherit; }
 .project-points li::before { content: "→ "; color: var(--accent); }
 .project-foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
 
+.cta-group { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.shot { display: block; width: 100%; height: auto; }
+
 .map { display: block; width: 100%; height: auto; }
 .map-route { stroke-dasharray: 640; stroke-dashoffset: 640; transition: stroke-dashoffset 1.8s ease; }
 .project.in .map-route { stroke-dashoffset: 0; }

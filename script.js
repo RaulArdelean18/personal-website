@@ -57,8 +57,23 @@ const data = {
       ]
     }
   ],
-  // visual: "map" (route illustration) | "polen" (animated terminal)
+  // visual: "map" (route illustration) | "polen" (animated terminal) | "bookstack" (screenshot)
+  // demo: optional second button, shown before cta
   projects: [
+    {
+      visual: "bookstack",
+      title: "Bookstack",
+      date: "2026.12",
+      desc: "Two customers want the last copy of a book at the same moment. Who gets it? An online bookstore over a real catalog from Open Library, from search and filters to cart and checkout, where the last copy is only ever sold once.",
+      points: [
+        "stock and order saved in one transaction",
+        "keyset pagination for deep pages",
+        "REST and GraphQL APIs"
+      ],
+      stack: ["TypeScript", "Next.js", "PostgreSQL", "GraphQL", "Drizzle ORM", "Playwright"],
+      demo: { label: "live demo ↗", href: "https://bookstack.raulardelean.com/" },
+      cta: { label: "code on GitHub ↗", href: "https://github.com/RaulArdelean18/bookstack" }
+    },
     {
       visual: "map",
       title: "GhostFleet",
@@ -281,16 +296,24 @@ const polenTerm = `
     <div class="term-line"><span class="term-badge">ACCEPTED</span> <span class="term-score">100 / 100</span> <span class="term-dim">·</span> <span class="term-cx">O(N·M + Q)</span></div>
   </div>`;
 
-$("#projects-list").innerHTML = data.projects.map(({ visual, title, date, desc, points, stack, cta }) => `
+const bookstackShot = `
+  <picture>
+    <source media="(max-width: 760px)" srcset="./assets/bookstack-mobile.webp" width="990" height="930">
+    <img class="shot" src="./assets/bookstack.webp" width="1800" height="865" alt="Bookstack home page: search bar, sorting and a grid of books with covers and prices">
+  </picture>`;
+
+const visuals = { map: mapSvg, polen: polenTerm, bookstack: bookstackShot };
+
+$("#projects-list").innerHTML = data.projects.map(({ visual, title, date, desc, points, stack, demo, cta }) => `
   <article class="project reveal"${visual === "polen" ? ' id="polen"' : ""}>
-    <div class="project-visual">${visual === "map" ? mapSvg : polenTerm}</div>
+    <div class="project-visual">${visuals[visual]}</div>
     <div class="project-body">
       <div class="project-head"><h3>${esc(title)}</h3><span class="project-date">${esc(date)}</span></div>
       <p class="project-desc">${esc(desc)}</p>
       ${points.length ? `<ul class="project-points">${points.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}
       <div class="project-foot">
         <div>${stack.map((s) => `<span class="chip">${esc(s)}</span>`).join("")}</div>
-        <a class="cta" href="${cta.href}"${ext(cta.href)}>${esc(cta.label)}</a>
+        <div class="cta-group">${[demo, cta].filter(Boolean).map((l) => `<a class="cta" href="${l.href}"${ext(l.href)}>${esc(l.label)}</a>`).join("")}</div>
       </div>
     </div>
   </article>`).join("");

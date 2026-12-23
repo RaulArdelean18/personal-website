@@ -76,7 +76,7 @@ Common updates:
 - `nav` - navigation links
 - `hero` - name, the `cat about.txt` lines, and the hero links (email, CV, GitHub, LinkedIn)
 - `journey` - schools and their results, each tagged `award`, `committee`, `tutor` or `national`
-- `projects` - project cards; `visual` picks the illustration (`map` for GhostFleet, `polen` for the animated terminal)
+- `projects` - project cards; `visual` picks the illustration (`map` for GhostFleet, `polen` for the animated terminal, `bookstack` for its screenshot in `assets/`); `demo` is an optional extra button
 - `stack` - technical skills, grouped
 - `contact` - email and social/contact links
 
